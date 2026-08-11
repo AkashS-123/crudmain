@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Sable Leather Backpack",
+      "description": "A hand-stitched leather backpack with a padded laptop sleeve and brass hardware.",
+      "price": 129.99,
+      "photo": "https://picsum.photos/seed/sable-leather-backpack/600/400",
+      "rating": 4.5
+    },
+    {
+      "id": "2",
+      "title": "Ceramic Pour-Over Kettle",
+      "description": "A slow-neck kettle designed for even, controlled pours during your morning brew.",
+      "price": 39.5,
+      "photo": "https://picsum.photos/seed/ceramic-pour-over-kettle/600/400",
+      "rating": 4.2
+    },
+    {
+      "id": "3",
+      "title": "Wool Overshirt",
+      "description": "A heavyweight wool overshirt built for cold mornings and long walks.",
+      "price": 88,
+      "photo": "https://picsum.photos/seed/wool-overshirt/600/400",
+      "rating": 4.8
+    },
+    {
+      "id": "4",
+      "title": "Walnut Desk Organizer",
+      "description": "A solid walnut tray to keep pens, cards, and notebooks in one tidy place.",
+      "price": 45.25,
+      "photo": "https://picsum.photos/seed/walnut-desk-organizer/600/400",
+      "rating": 4.0
+    }
+  ]
+}
